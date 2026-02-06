@@ -1,0 +1,7 @@
+{
+  "name": "Aprentech",
+  "description": "Indigenous language preservation and learning tool featuring Gemini Live voice interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
